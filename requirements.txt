@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchainhub
+chromadb
+tiktoken
+beautifulsoup4
+python-dotenv
